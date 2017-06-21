@@ -1,5 +1,3 @@
-## Redis Backup
-
 #### Save
 
 1. Navigate to redis install `cd C:\inetpub\redis`.
