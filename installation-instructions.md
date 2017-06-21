@@ -1,16 +1,16 @@
 1. Clone [EsriJson](https://github.com/steveoh/EsriJson) and [GeoJSON.Net](https://github.com/steveoh/GeoJSON.Net) to `C:\Projects\GitHub`.
 1. Create a `webapi` website in IIS
-  11. Point the website to the `WebAPI.API` project folder 
-  11. Add `webapi` to the host name field to filter all `webapi` requests to the new website.
+    1. Point the website to the `WebAPI.API` project folder 
+    1. Add `webapi` to the host name field to filter all `webapi` requests to the new website.
 1. Create a `dashboard` website in IIS
-  11. Point the website to the `WebAPI.Dashboard` project folder
-  11. Add `dashboard` to the host name field to filter all requests to the new website.
+     1. Point the website to the `WebAPI.Dashboard` project folder
+      1. Add `dashboard` to the host name field to filter all requests to the new website.
 1. Install [RavenDB](https://ravendb.net/). The currently configured version is **3.5.3**.
-  11. Make sure the RavenDB version matches  the NuGet [package reference version](./WebAPI.API/packages.config).
-  11. Create a new database called `WSUT`.
-  11. To get the current user list and api keys, import a `.ravendump` file from the hosting server.
+    1. Make sure the RavenDB version matches  the NuGet [package reference version](./WebAPI.API/packages.config).
+    1. Create a new database called `WSUT`.
+    1. To get the current user list and api keys, import a `.ravendump` file from the hosting server.
 1. Install [Redis](https://github.com/MSOpenTech/redis/releases) and accept the default options.
-  11. Refer to [[the wiki|Save-Load-Redis-Backup]] for creating and importing a backup.
+    1. Refer to [[the wiki|Save-Load-Redis-Backup]] for creating and importing a backup.
 1. Create a copy of `Soe.Common/App.sample.config` as `App.config` and fill in the
 1. ArcGIS Server services
 1. Add entries to hosts file
