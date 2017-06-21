@@ -18,6 +18,6 @@ Argument values:
 
 The webapi python module speeds up the development cycle when working on the soe's. After a successful project build, run the `soe-publish` command to update server.
 
-The `WebApi.Api.Tests` project has a [Baseline address test](../blob/master/WebAPI.API.Tests/GeocodingBaselineTests.cs) that takes all of the addresses from a file geodatabase that contains the `streetname`, `city`, `zipcode`, `x`, and `y` columns and with NUnit's ability to create tests from a CSV file, creates _a lot_ of tests. Use the `create-test-addresses` cli option any time the Quality Assurance address geodatabase changes to update the csv's that the tests reference.
+The `WebApi.Api.Tests` project has a [Baseline address test](../blob/master/WebAPI.API.Tests/GeocodingBaselineTests.cs) that takes all of the addresses from a file geodatabase that contains the `address`, `city`, `zipcode`, `point_x`, and `point_y` columns and with NUnit's ability to create tests from a CSV file, creates _a lot_ of tests. Use the `create-test-addresses` cli option any time the Quality Assurance address geodatabase changes to update the csv's that the tests reference.
 
 The web api depends on google spread sheets to keep certain data evergreen. Run the `update-cache` cli method and place the output in the [CacheConfig](../blob/master/WebAPI.API/App_Start/CacheConfig.cs) file.
