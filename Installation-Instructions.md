@@ -1,5 +1,5 @@
 1. Clone this repo along side [EsriJson](https://github.com/steveoh/EsriJson) and [GeoJSON.Net](https://github.com/steveoh/GeoJSON.Net)
-1. Setup [IIS](IIS Websites)
+1. Setup [IIS](IIS-Websites)
 1. Install [RavenDB](https://ravendb.net/). The currently configured version is **3.5.3**
     1. Make sure the RavenDB version matches  the NuGet [package reference version](../blob/master/WebAPI.API/packages.config)
     1. Create a new database called `WSUT`
