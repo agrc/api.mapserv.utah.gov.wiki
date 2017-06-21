@@ -1,6 +1,6 @@
 #### CLI options
 
-```py
+```
 Web API Tooling
 Usage:
   webapi soe-publish <host> <name> <configuration>
