@@ -9,7 +9,7 @@
 
 ### WebApi.API
 
-1. Create a `connections.config` file base on the [connections.sample.config](../blob/master/WebAPI.API/connections.sample.config).
+1. Create a `connections.config` file base on the [connections.template.config](../blob/master/WebAPI.API/connections.template.config).
      1. Fill out the URI to your ravendb instance. eg: `Url=http://127.0.0.1:8082;Database=WSUT;`
 1. Create a `secrets.config` file based on the [secrets.template.config](../blob/master/WebAPI.API/secrets.template.config)
 
