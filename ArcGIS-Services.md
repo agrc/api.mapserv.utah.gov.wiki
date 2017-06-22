@@ -3,6 +3,7 @@
 1. Create a `locators.gdb` in `c:\MapData\`
 1. Import `SGID10.Location.AddressPoints` and `SGID10.Transportation.Roads`
 1. Run the below python script.
+1. Publish the services to a folder named `Geolocators`
 
 ```py
 #!/usr/bin/env python
