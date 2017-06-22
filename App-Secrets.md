@@ -23,9 +23,9 @@
 
 ### WebAPI.Dashboard
 
-1. Create a `connections.config` file base on the [connections.sample.config](../blob/master/WebAPI.API/connections.sample.config).
+1. Create a `connections.config` file base on the [connections.sample.config](../blob/master/WebAPI.API/connections.sample.config). This _should_ be the same as the `WebAPI.API/connections.config` file.
      1. Fill out the URI to your ravendb instance. eg: `Url=http://ip:port;Database=WSUT;`
-1. Create a `secrets.config` file based on the [secrets.template.config](../blob/master/WebAPI.Dashboard/secrets.template.config)
+1. Create a `secrets.config` file based on the [secrets.template.config](../blob/master/WebAPI.Dashboard/secrets.template.config).
 
 ### Soe.Common
 
