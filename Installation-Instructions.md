@@ -4,6 +4,5 @@
 1. Install [Redis](https://github.com/MSOpenTech/redis/releases) and accept the default options
     1. Refer to [save and load](Save-Load-Redis-Backup) article for creating and importing a backup
 1. Fill out [Application Secrets](App-Secrets)
-1. ArcGIS Server services
-1. Add entries to hosts file
 1. Build project in Visual Studio
+1. Create the [ArcGIS Server services](ArcGIS-Services)
