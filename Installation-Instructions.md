@@ -5,4 +5,5 @@
     1. Refer to [save and load](Save-Load-Redis-Backup) article for creating and importing a backup
 1. Fill out [Application Secrets](App-Secrets)
 1. Build project in Visual Studio
+1. [Add Extensions](Register-Soes) to ArcGIS Server
 1. Create the [ArcGIS Server services](ArcGIS-Services)
