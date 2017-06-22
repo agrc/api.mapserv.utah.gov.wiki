@@ -29,4 +29,4 @@
 
 ### Soe.Common
 
-1. Create an `app.config` file based on `Soe.Common/App.sample.config`
+1. Create an `secrets.config` file based on [secrets.template.config](../blob/master/Soe.Common/secrets.template.config)
