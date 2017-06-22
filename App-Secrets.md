@@ -15,7 +15,7 @@
 
 ### WebAPI.Api.Tests
 
-1. Create an `App.config` file based on the [App.template.config](../blob/master/WebAPI.API.Tests/App.template.config). It _should_ contain the same values from the `WebAPI.API/secrets.config` data. 
+1. Create an `secrets.config` file based on the [secrets.template.config](../blob/master/WebAPI.API.Tests/secrets.template.config). It _should_ contain the same values from the `WebAPI.API/secrets.config` data. 
 
 ### WebAPI.Common
 
