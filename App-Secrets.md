@@ -1,6 +1,6 @@
 ### python webapi module
 
-1. Create a `secrets.py` file based on the `secrets.template.py`. Add the ArcGIS Server administrator username and password. This allows the module to manage the arcgis server soe's. 
+1. Create a `secrets.py` file based on the `secrets.template.py`. Add the ArcGIS Server administrator username and password. This allows the module to manage the arcgis server soe's.
 1. The python module requires an `agrc@sgid10.sde` that points to the SGID for PO Box and Post office data. 
 1. A google oath key json file named `gspread-71262bb748ee.json` needs to be in the `/scripts/webapi/data` folder to access the following google sheets:
    - [USPS Delivery Points](https://docs.google.com/spreadsheets/d/1rgqNweBxiqWVwxTlMWgX-sN8IJguvlUcY0yOvmI8JuQ/edit#gid=0)
@@ -11,15 +11,15 @@
 
 1. Create a `connections.config` file base on the [connections.template.config](../blob/master/WebAPI.API/connections.template.config).
      1. Fill out the URI to your ravendb instance. eg: `Url=http://127.0.0.1:8082;Database=WSUT;`
-1. Create a `secrets.config` file based on the [secrets.template.config](../blob/master/WebAPI.API/secrets.template.config)
+1. Create a `secrets.config` file based on the [secrets.template.config](../blob/master/WebAPI.API/secrets.template.config).
 
 ### WebAPI.Api.Tests
 
-1. Create an `app.config` 
+1. Create an `App.config` file based on the [App.template.config](../blob/master/WebAPI.API.Tests/App.template.config). It _should_ contain the same values from the `WebAPI.API/secrets.config` data. 
 
 ### WebAPI.Common
 
-1. Create an `app.config`
+1. Create an `App.config`
 1. Create a `secrets.config`
 
 ### WebAPI.Dashboard
