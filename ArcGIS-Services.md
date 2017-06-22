@@ -1,9 +1,15 @@
+### Server Object Extensions (SOE)
+
+1. Publish the `\maps\Empty.mxd` to ArcGIS Server twice with the following names into a folder named `Soe`
+      1. `SearchApi`
+      1. `WSUTUpgrade`
+
 ### Locators
 
 1. Create a `locators.gdb` in `c:\MapData\`
 1. Import `SGID10.Location.AddressPoints` and `SGID10.Transportation.Roads`
-1. Run the below python script.
-1. Publish the services to a folder named `Geolocators`
+1. Run the below python script
+1. Publish the services to ArcGIS Server in a folder named `Geolocators`
 
 ```py
 #!/usr/bin/env python
