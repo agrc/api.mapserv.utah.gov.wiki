@@ -2,10 +2,11 @@
 
 1. Publish the `\maps\Empty.mxd` to ArcGIS Server twice with the following names into a folder named `Soe`
       1. `SearchApi`
+          - Capabilities: `Mapping`, `SearchApi`
       1. `WSUTUpgrade`
+          - Capabilities: `Mapping`, `WSUTUpgrade`
 1. Service Properties
-      - Capabilities: Mapping
-      - Pooling: min: 1 max: 2 Timeouts: 30;30;300
+      - Pooling: min: `1` max: `2` Timeouts: `30;30;300`
 
 ### Locators
 
