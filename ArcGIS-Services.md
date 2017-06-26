@@ -20,6 +20,7 @@
 # * coding: utf8 *
 '''
 CreateLocators.py
+
 A module that contains code to create the mapserv locators
 '''
 
@@ -110,19 +111,20 @@ arcpy.CreateAddressLocator_geocoding(
     enable_suggestions='DISABLED')
 
 fields = [
-    "'Feature ID' OBJECTID VISIBLE NONE;", "'*House Number' AddNum VISIBLE NONE;", "Side <None> VISIBLE NONE;", "'Prefix Direction' <None> VISIBLE NONE;",
-    "'Prefix Type' PrefixDir VISIBLE NONE;", "'*Street Name' STREETNAME VISIBLE NONE;", "'Suffix Type' STREETTYPE VISIBLE NONE;",
-    "'Suffix Direction' SUFFIXDIR VISIBLE NONE;", "'City or Place' AddSystem VISIBLE NONE;", "'ZIP Code' <None> VISIBLE NONE;", "State <None> VISIBLE NONE;",
-    "'Street ID' <None> VISIBLE NONE;", "'Display X' <None> VISIBLE NONE;", "'Display Y' <None> VISIBLE NONE;", "'Min X value for extent' <None> VISIBLE NONE;",
-    "'Max X value for extent' <None> VISIBLE NONE;", "'Min Y value for extent' <None> VISIBLE NONE;", "'Max Y value for extent' <None> VISIBLE NONE;",
-    "'Additional Field' <None> VISIBLE NONE;", "'Altname JoinID' <None> VISIBLE NONE"
+  "'Point Address ID' OBJECTID VISIBLE NONE;'Street ID' <None> VISIBLE NONE;'*House Number' AddNum VISIBLE NONE;Side <None> VISIBLE NONE;'Full Street Name' <None> VISIBLE NONE;",
+  "'Prefix Direction' PrefixDir VISIBLE NONE;'Prefix Type' <None> VISIBLE NONE;'*Street Name' StreetName VISIBLE NONE;'Suffix Type' StreetType VISIBLE NONE;",
+  "'Suffix Direction' SuffixDir VISIBLE NONE;'City or Place' AddSystem VISIBLE NONE;County <None> VISIBLE NONE;State <None> VISIBLE NONE;'State Abbreviation' <None> VISIBLE NONE;",
+  "'ZIP Code' <None> VISIBLE NONE;'Country Code' <None> VISIBLE NONE;'2-Digit Language Code' <None> VISIBLE NONE;'1-Digit Language Code' <None> VISIBLE NONE;",
+  "'Admin Language Code' <None> VISIBLE NONE;'Block ID' <None> VISIBLE NONE;'Street Rank' <None> VISIBLE NONE;'Display X' <None> VISIBLE NONE;'Display Y' <None> VISIBLE NONE;",
+  "'Min X value for extent' <None> VISIBLE NONE;'Max X value for extent' <None> VISIBLE NONE;'Min Y value for extent' <None> VISIBLE NONE;'Max Y value for extent' <None> VISIBLE NONE;",
+  "'Additional Field' <None> VISIBLE NONE;'Altname JoinID' <None> VISIBLE NONE;'City Altname JoinID' <None> VISIBLE NONE"
 ]
 
-arcpy.CreateAddressLocator_geocoding(
-    in_address_locator_style='US Address - Single House',
+arcpy.geocoding.CreateAddressLocator(
+    in_address_locator_style="US Address - Single House", 
     in_reference_data=join(reference_data_path, "AddressPoints 'Primary Table'"),
-    in_field_map=''.join(fields),
+    in_field_map=''.join(fields), 
     out_address_locator=join(output_location, 'AddressPoints_AddressSystem'),
-    config_keyword='',
-    enable_suggestions='DISABLED')
+    config_keyword=None, 
+    enable_suggestions="DISABLED")
 ```
