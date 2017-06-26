@@ -1,3 +1,7 @@
+#### Requirements
+
+1. pip install glob2 gspread oauth2client jinja2
+
 #### CLI options
 
 ```
