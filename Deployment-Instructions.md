@@ -3,7 +3,9 @@
 1. Install the IIS Recommended Configuration via the WPI
 1. Install RavenDB
 1. Install Redis
-1. Release build the web api SOE projects
+1. Release build the web api
 1. Add the release SOE extensions to ArcGIS Server
+1. Create `api.mapserv.utah.gov` and `developer.mapserv.utah.gov` websites in iis
+1. Web deploy to those websites from `WebAPI.API` and `WebAPI.Dashboard`
 1. Publish map services and enable SOE capabilities
 1. Create `C:\MapData`
