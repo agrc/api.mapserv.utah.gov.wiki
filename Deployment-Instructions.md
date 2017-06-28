@@ -4,6 +4,7 @@
 1. Add the IIS role with the Web Platform Installer
 1. Install the IIS Recommended Configuration via the WPI
 1. Create `api.mapserv.utah.gov` and `developer.mapserv.utah.gov` websites in iis
+1. Enable 32 bit applications on the `api.mapserv.utah.gov` application pool
 1. Install RavenDB
 1. Install Redis
 1. Publish map services and enable SOE capabilities
