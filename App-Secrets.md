@@ -10,7 +10,7 @@
 1. Place an esri connection string named `sgid10.sde` that points to the SGID for PO Box and Post office data in the root of this project.
 1. Place a [google service account key](https://console.developers.google.com/apis) json file named `client_secrets.json` in the root of this project. This is necessary to access the following google sheets:
    - [USPS Delivery Points](https://docs.google.com/spreadsheets/d/1rgqNweBxiqWVwxTlMWgX-sN8IJguvlUcY0yOvmI8JuQ/edit#gid=0)
-   -[City, place names, and abbreviations with address systems](https://docs.google.com/spreadsheets/d/1Dc77HLVn9YXgY1JkcqqaMh1Tm0cemwXxFfyHb7dP0Cs/edit#gid=0)
+   - [City, place names, and abbreviations with address systems](https://docs.google.com/spreadsheets/d/1Dc77HLVn9YXgY1JkcqqaMh1Tm0cemwXxFfyHb7dP0Cs/edit#gid=0)
    - [Zip Codes In Address Quadrants](https://docs.google.com/spreadsheets/d/1HX47abPQ24LqB8iUHu6HTSmTnbU1YN9WvxO6BDsHCLg/edit#gid=0)
    - [Zip9 Corrections](https://docs.google.com/spreadsheets/d/1ZqXyQflKQ8q-sBHCHLaYaQXY90aOFU0JPc4-M_41GM0/edit#gid=0)
 
